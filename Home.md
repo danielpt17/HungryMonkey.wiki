@@ -1,14 +1,15 @@
-Welcome to the Hungry Monkey wiki!
+# Welcome to the Hungry Monkey wiki!
 
-Here you will find our client and server(master) sides of our final project Hungry Monkey - an andorid application that will provide a search engine for restaurants by inputting a dish/drink name . 
-our app will give you the best results of restaurants around you and by your needs (like : cheap price or only fancy restaurants).
+###  Here you will find our client and server(master) sides of our final project Hungry Monkey - an andorid application that will provide a search engine for restaurants by inputting a dish/drink name . 
+### our app will give you the best results of restaurants around you and by your needs (like : cheap price or only fancy restaurants).
 
 Our Goal:
 
 An android app in the framework of a Final project. 
 our Goal is that at the end of this year we will have a Management Interface for our restaurant owners and a friendly food search engine application with useful features that will answer all our user’s needs .
-[Our Alpha report ](https://github.com/danielpt17/HungryMonkey/blob/client/%D7%A9%D7%9C%D7%91%20%D7%94%D7%94%D7%A6%D7%A2%D7%94%20%D7%A9%D7%A0%D7%99%20%D7%95%D7%93%D7%A0%D7%99%D7%90%D7%9C%202%20(2).docx)
 
+
+<br>
 a few screen shots of our first version :  
 [our Management Inerface](https://github.com/danielpt17/HungryMonkey/blob/master/app.png)
 [Our home screen app ](https://github.com/danielpt17/HungryMonkey/blob/master/web.png)
@@ -16,5 +17,9 @@ a few screen shots of our first version :
 
 
 here you can view our Alpah report : 
+[Alpha](https://github.com/danielpt17/HungryMonkey/blob/client/%D7%A9%D7%9C%D7%91%20%D7%94%D7%94%D7%A6%D7%A2%D7%94%20%D7%A9%D7%A0%D7%99%20%D7%95%D7%93%D7%A0%D7%99%D7%90%D7%9C%202%20(2).docx)
+<br>
+
 Hope you all enjoy!
-by Daniel & Shani :)))
+<br>
+_**by Daniel & Shani :)))**_
