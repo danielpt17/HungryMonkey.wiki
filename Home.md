@@ -2,6 +2,7 @@
 
 ![hm_logo](https://github.com/danielpt17/HungryMonkey/blob/client3/baby666.png/v=4&s=200)
 
+<img src="https://github.com/danielpt17/HungryMonkey/blob/client3/baby666.png" width="48">  
 
 ###  Here you will find our client and server(master) sides of our final project Hungry Monkey - an andorid application that will provide a search engine for restaurants by inputting a dish/drink name . 
 ### our app will give you the best results of restaurants around you and by your needs (like : cheap price or only fancy restaurants).
