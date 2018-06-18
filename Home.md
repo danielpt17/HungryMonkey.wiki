@@ -19,12 +19,12 @@ a few screen shots of our first version :
 
 Here are a few screenshots of our final version :)
 ![login page](https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.49%20(1).jpeg)
-![Sign up page](https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.49%20(2).jpeg)
+![Sign up page](https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.49%20(2).jpeg 250x250)
 ![options screen ](https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(1).jpeg)
 ![an example of a search result](https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(4).jpeg)
 ![restaurant details and navigation to to the restaurant](https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(3).jpeg)
 ![Home screen](https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.50.jpeg)
-![recommendation page ](https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.49.jpeg)
+![recommendation page ](https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.49.jpeg 250x250))
 
 here you can view our Alpah report : 
 [Alpha](https://github.com/danielpt17/HungryMonkey/blob/client/%D7%A9%D7%9C%D7%91%20%D7%94%D7%94%D7%A6%D7%A2%D7%94%20%D7%A9%D7%A0%D7%99%20%D7%95%D7%93%D7%A0%D7%99%D7%90%D7%9C%202%20(2).docx)
