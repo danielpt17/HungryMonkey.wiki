@@ -7,10 +7,18 @@
 ###  Here you will find our client and server(master) sides of our final project Hungry Monkey - an andorid application that will provide a search engine for restaurants by inputting a dish/drink name . 
 ### our app will give you the best results of restaurants around you and by your needs (like : cheap price or only fancy restaurants).
 
-###Our Goal:
+#Our Goal:
 
 An android app in the framework of a Final project. 
-our Goal is that at the end of this year we will have a Management Interface for our restaurant owners and a friendly food search engine application with useful features that will answer all our user’s needs .
+our goal is that at the end of this year we will have a Management Interface for our restaurant owners and a friendly food search engine application with useful features that will answer all our user’s needs .
+
+Here is where you can find all the client-side (android files) 
+[https://github.com/danielpt17/HungryMonkey/tree/client3]
+
+Here you can find our scheduled diary 
+
+[https://paper.dropbox.com/doc/Project-overview-Hungry-Monkey-vvJDrBjUxaNgpJj3rnYDy]
+
 
 
 <br>
