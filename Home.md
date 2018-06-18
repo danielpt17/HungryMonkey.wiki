@@ -22,13 +22,15 @@ Here are a few screenshots of our final version :)
  
 <img src="https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(4).jpeg" width="500" height="700"> <br/>
 
-<img src="https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(1).jpeg width="500" height="700"><br/> 
+<img src="https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(1).jpeg width="500" height="700"> <br/> 
 
 <img src="https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.49%20(2).jpeg" width="500" height="700"><br/> 
 
 <img src="https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.49%20(1).jpeg" width="500" height="700"> <br/>
 
-<img src="https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.49.jpeg 250x250" width="500" height="700"><br/> 
+<img src="https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.49.jpeg" width="500" height="700"><br/> 
+
+Here as a peek at our our website -  interface management for restaurant owners 
 
 here you can view our Alpah report : 
 [Alpha](https://github.com/danielpt17/HungryMonkey/blob/client/%D7%A9%D7%9C%D7%91%20%D7%94%D7%94%D7%A6%D7%A2%D7%94%20%D7%A9%D7%A0%D7%99%20%D7%95%D7%93%D7%A0%D7%99%D7%90%D7%9C%202%20(2).docx)
