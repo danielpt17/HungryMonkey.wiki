@@ -17,11 +17,15 @@ a few screen shots of our first version :
 [our Management Inerface](https://github.com/danielpt17/HungryMonkey/blob/master/app.png)
 [Our home screen app ](https://github.com/danielpt17/HungryMonkey/blob/master/web.png)
 
+Here are a few screenshots of our final version :)
+
+
 
 
 here you can view our Alpah report : 
 [Alpha](https://github.com/danielpt17/HungryMonkey/blob/client/%D7%A9%D7%9C%D7%91%20%D7%94%D7%94%D7%A6%D7%A2%D7%94%20%D7%A9%D7%A0%D7%99%20%D7%95%D7%93%D7%A0%D7%99%D7%90%D7%9C%202%20(2).docx)
 <br>
+
 
 Hope you all enjoy!
 <br>
