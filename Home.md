@@ -1,7 +1,6 @@
 # Welcome to the Hungry Monkey wiki!
 
 
-
 <img src="https://github.com/danielpt17/HungryMonkey/blob/client3/baby666.png" width="500" height="500">  
 
 ###  Here you will find our client and server(master) sides of our final project Hungry Monkey - an andorid application that will provide a search engine for restaurants by inputting a dish/drink name . 
@@ -14,8 +13,8 @@ our goal is that at the end of this year we will have a Management Interface for
 
 
 # to try our app:
-Here is where you can find all the client-side (android files) 
-[android app ](https://github.com/danielpt17/HungryMonkey/tree/client3)
+Here is where you can find all the client-side (android files) (please ignore the others)
+[android app ](https://github.com/danielpt17/HungryMonkey/tree/client3/client-side/Hungry_Monkey)
 
 and here is our management interface website where the restaurant owner can add his own restaurant details and menu and be saved at our database.
 to try it and see for yourself you can click here:
