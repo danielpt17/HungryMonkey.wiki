@@ -37,7 +37,7 @@ Here are a few screenshots of our final version :)
  
 <img src="https://github.com/danielpt17/HungryMonkey/blob/master/assets/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(4).jpeg" width="500" height="700"> <br/>
 
-<img src="https://github.com/danielpt17/HungryMonkey/blob/master/assets/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(1).jpeg width="500" height="700"> <br/> 
+<img src="https://github.com/danielpt17/HungryMonkey/blob/master/assets/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(1).jpeg" width="500" height="700"> <br/> 
 
 <img src="https://github.com/danielpt17/HungryMonkey/blob/master/assets/WhatsApp%20Image%202018-06-18%20at%2021.53.49%20(2).jpeg" width="500" height="700"><br/> 
 
