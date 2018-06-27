@@ -30,20 +30,20 @@ Here you can find our scheduled diary
 
 <br>
 Here are a few screenshots of our final version :) 
-<img src="https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.50.jpeg" width="500" height="700">  
+<img src="https://github.com/danielpt17/HungryMonkey/blob/master/assets/WhatsApp%20Image%202018-06-18%20at%2021.53.50.jpeg" width="500" height="700">  
 <br/>
 
-<img src="https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(3).jpeg" width="500" height="700"><br/> 
+<img src="https://github.com/danielpt17/HungryMonkey/blob/master/assets/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(3).jpeg" width="500" height="700"><br/> 
  
-<img src="https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(4).jpeg" width="500" height="700"> <br/>
+<img src="https://github.com/danielpt17/HungryMonkey/blob/master/assets/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(4).jpeg" width="500" height="700"> <br/>
 
-<img src="https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(1).jpeg width="500" height="700"> <br/> 
+<img src="https://github.com/danielpt17/HungryMonkey/blob/master/assets/WhatsApp%20Image%202018-06-18%20at%2021.53.50%20(1).jpeg width="500" height="700"> <br/> 
 
-<img src="https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.49%20(2).jpeg" width="500" height="700"><br/> 
+<img src="https://github.com/danielpt17/HungryMonkey/blob/master/assets/WhatsApp%20Image%202018-06-18%20at%2021.53.49%20(2).jpeg" width="500" height="700"><br/> 
 
-<img src="https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.49%20(1).jpeg" width="500" height="700"> <br/>
+<img src="https://github.com/danielpt17/HungryMonkey/blob/master/assets/WhatsApp%20Image%202018-06-18%20at%2021.53.49%20(1).jpeg" width="500" height="700"> <br/>
 
-<img src="https://github.com/danielpt17/HungryMonkey/blob/client3/WhatsApp%20Image%202018-06-18%20at%2021.53.49.jpeg" width="500" height="700"><br/> 
+<img src="https://github.com/danielpt17/HungryMonkey/blob/master/assets/WhatsApp%20Image%202018-06-18%20at%2021.53.49.jpeg" width="500" height="700"><br/> 
 
 Here as a peek at our our website -  interface management for restaurant owners 
 
